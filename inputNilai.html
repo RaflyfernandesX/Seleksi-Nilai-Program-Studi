@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Input Nilai</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="blob blob1"></div>
+<div class="blob blob2"></div>
+
+<div class="container form-container">
+
+    <div class="top-title">
+
+        <h1>
+            <i class="fa-solid fa-user-graduate"></i>
+            Data Nilai
+        </h1>
+
+        <p>
+            Masukkan nilai untuk mengetahui peluang diterima.
+        </p>
+
+    </div>
+
+    <div class="selected-major">
+
+        <span>Jurusan Dipilih</span>
+
+        <h2 id="namaJurusan">
+            Loading...
+        </h2>
+
+    </div>
+
+    <div class="progress-box">
+
+        <div class="progress-text">
+
+            <span>Progress Pengisian</span>
+
+            <span id="progressPersen">
+                0%
+            </span>
+
+        </div>
+
+        <div class="progress">
+
+            <div class="progress-bar" id="progressBar"></div>
+
+        </div>
+
+    </div>
+
+    <form id="formNilai">
+
+        <div class="input-group">
+
+            <label>
+                <i class="fa-solid fa-square-root-variable"></i>
+                Matematika
+            </label>
+
+            <input
+                type="number"
+                id="nilai1"
+                placeholder="0 - 100"
+                min="0"
+                max="100"
+                required>
+
+        </div>
+
+        <div class="input-group">
+
+            <label>
+                <i class="fa-solid fa-book-open"></i>
+                Bahasa Indonesia
+            </label>
+
+            <input
+                type="number"
+                id="nilai2"
+                placeholder="0 - 100"
+                min="0"
+                max="100"
+                required>
+
+        </div>
+
+        <div class="input-group">
+
+            <label>
+                <i class="fa-solid fa-language"></i>
+                Bahasa Inggris
+            </label>
+
+            <input
+                type="number"
+                id="nilai3"
+                placeholder="0 - 100"
+                min="0"
+                max="100"
+                required>
+
+        </div>
+
+        <div class="button-group">
+
+            <button
+                type="button"
+                class="secondary-btn"
+                onclick="kembali()">
+
+                <i class="fa-solid fa-arrow-left"></i>
+
+                Kembali
+
+            </button>
+
+            <button
+                type="submit"
+                class="primary-btn">
+
+                <i class="fa-solid fa-calculator"></i>
+
+                Hitung Nilai
+
+            </button>
+
+        </div>
+
+    </form>
+
+    <div class="loading" id="loading">
+
+        <div class="spinner"></div>
+
+        <p>
+            Sedang menghitung...
+        </p>
+
+    </div>
+
+    <div class="result-card" id="hasilCard">
+
+        <div class="status-icon" id="statusIcon">
+
+            ✔
+
+        </div>
+
+        <h2 id="statusText">
+            LULUS
+        </h2>
+
+        <div class="hasil-grid">
+
+            <div>
+
+                <span>Jurusan</span>
+
+                <strong id="hasilJurusan">
+                    -
+                </strong>
+
+            </div>
+
+            <div>
+
+                <span>Minimal Nilai</span>
+
+                <strong id="hasilMinimal">
+                    -
+                </strong>
+
+            </div>
+
+            <div>
+
+                <span>Rata-rata</span>
+
+                <strong id="hasilRata">
+                    -
+                </strong>
+
+            </div>
+
+            <div>
+
+                <span>Peluang</span>
+
+                <strong id="hasilPersen">
+                    -
+                </strong>
+
+            </div>
+
+        </div>
+
+        <div class="message" id="hasilPesan">
+
+        </div>
+
+        <div class="button-group">
+
+            <button
+                class="secondary-btn"
+                onclick="resetData()">
+
+                <i class="fa-solid fa-rotate-left"></i>
+
+                Reset
+
+            </button>
+
+            <button
+                class="primary-btn"
+                onclick="window.location.href='index.html'">
+
+                <i class="fa-solid fa-house"></i>
+
+                Home
+
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+<div id="toast" class="toast">
+
+    Data berhasil diproses
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

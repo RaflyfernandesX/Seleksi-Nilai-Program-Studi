@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistem Seleksi PRODI UPI Kampus Purwakarta</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+<body>
+
+<div class="blob blob1"></div>
+<div class="blob blob2"></div>
+
+<header class="header">
+
+    <h1>
+        <i class="fa-solid fa-graduation-cap"></i>
+         Sistem Seleksi Jurusan
+    </h1>
+
+    <p>
+        Kampus UPI di Purwakarta
+    </p>
+
+</header>
+
+<section class="stats">
+
+    <div class="stat-card">
+        <i class="fa-solid fa-building-columns"></i>
+        <h2>5</h2>
+        <span>Program Studi</span>
+    </div>
+
+    <div class="stat-card">
+        <i class="fa-solid fa-chart-line"></i>
+        <h2>80 - 90</h2>
+        <span>Nilai Minimal</span>
+    </div>
+
+    <div class="stat-card">
+        <i class="fa-solid fa-circle-check"></i>
+        <h2>Online</h2>
+        <span>Status</span>
+    </div>
+
+</section>
+
+<div class="container">
+
+    <div class="title">
+
+        <h2>Pilih Program Studi</h2>
+
+        <p>
+            Klik salah satu program studi yang ingin kamu pilih.
+        </p>
+
+    </div>
+
+    <div class="major-grid">
+
+        <!-- PSTI -->
+
+        <div class="major-card">
+
+            <div class="icon blue">
+                <i class="fa-solid fa-laptop-code"></i>
+            </div>
+
+            <h3>PSTI</h3>
+
+            <span class="subtitle">
+                Pendidikan Sistem dan Teknologi Informasi
+            </span>
+
+            <div class="minimal">
+                Minimal Nilai
+                <strong>90</strong>
+            </div>
+
+            <button onclick="pilihJurusan('PSTI')">
+                Pilih Jurusan
+            </button>
+
+        </div>
+
+        <!-- SISTEL -->
+
+        <div class="major-card">
+
+            <div class="icon purple">
+                <i class="fa-solid fa-satellite-dish"></i>
+            </div>
+
+            <h3>SISTEL</h3>
+
+            <span class="subtitle">
+                Sistem Telekomunikasi
+            </span>
+
+            <div class="minimal">
+                Minimal Nilai
+                <strong>88</strong>
+            </div>
+
+            <button onclick="pilihJurusan('SISTEL')">
+                Pilih Jurusan
+            </button>
+
+        </div>
+
+        <!-- PGSD -->
+
+        <div class="major-card">
+
+            <div class="icon orange">
+                <i class="fa-solid fa-school"></i>
+            </div>
+
+            <h3>PGSD</h3>
+
+            <span class="subtitle">
+                Pendidikan Guru Sekolah Dasar
+            </span>
+
+            <div class="minimal">
+                Minimal Nilai
+                <strong>85</strong>
+            </div>
+
+            <button onclick="pilihJurusan('PGSD')">
+                Pilih Jurusan
+            </button>
+
+        </div>
+
+        <!-- PGPAUD -->
+
+        <div class="major-card">
+
+            <div class="icon pink">
+                <i class="fa-solid fa-child-reaching"></i>
+            </div>
+
+            <h3>PGPAUD</h3>
+
+            <span class="subtitle">
+                Pendidikan Guru PAUD
+            </span>
+
+            <div class="minimal">
+                Minimal Nilai
+                <strong>80</strong>
+            </div>
+
+            <button onclick="pilihJurusan('PGPAUD')">
+                Pilih Jurusan
+            </button>
+
+        </div>
+
+        <!-- MKB -->
+
+        <div class="major-card">
+
+            <div class="icon green">
+                <i class="fa-solid fa-dna"></i>
+            </div>
+
+            <h3>MKB</h3>
+
+            <span class="subtitle">
+                Mekatronika dan Kecerdasan Buatan
+            </span>
+
+            <div class="minimal">
+                Minimal Nilai
+                <strong>89</strong>
+            </div>
+
+            <button onclick="pilihJurusan('MKB')">
+                Pilih Jurusan
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+<footer>
+
+    © 2024 Sistem Seleksi PRODI UPI Kampus Purwakarta
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
